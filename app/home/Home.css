@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  text-align: center;
+}
+
+/* Image bien centrée */
+.hero-image {
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+/* Titre */
+.hero h1 {
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* CONTAINER GLOBAL */
+.page-content {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+
+/* ===== NEWSLETTER FORM ===== */
+form {
+  background: linear-gradient(135deg, #f0f6f8, #ffffff);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  margin-top: 20px;
+}
+
+/* Label */
+form label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #203a43;
+}
+
+/* Input email */
+form input[type="email"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #cfdce3;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus input */
+form input[type="email"]:focus {
+  border-color: #2c5364;
+  box-shadow: 0 0 0 3px rgba(44, 83, 100, 0.15);
+}
+
+/* Bouton OK */
+button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #2c5364;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover bouton */
+button:hover {
+  background: #203a43;
+  transform: translateY(-2px);
+}
+/* TITRES PRINCIPAUX */
+h1 {
+  font-size: 2.2rem;      /* police plus grande */
+  font-weight: 700;      /* gras */
+  color: #203a43;
+  margin: 25px 0 15px;
+}
+
+/* Titre dans le hero */
+.hero h1 {
+  font-size: 2.5rem;     /* encore plus grand */
+  font-weight: 800;
+  color: white;
+}
+
+/* Titres Matières et Newsletter */
+div > h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c5364;
+  border-left: 6px solid #2c5364;
+  padding-left: 12px;
+  margin-top: 30px;
+}
+
+
+
